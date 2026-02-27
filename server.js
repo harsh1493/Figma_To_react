@@ -7,7 +7,7 @@ dotenv.config();
 const app = express();
 const PORT = process.env.PORT || 3002;
 
-app.use(cors({ origin: "https://figma-to-react-53j9.onrender.com" }));
+app.use(cors({ origin: "https://amazing-centaur-dbf762.netlify.app" }));
 app.use(express.json({ limit: "20mb" }));
 
 app.post("/api/generate", async (req, res) => {
